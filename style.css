@@ -1,0 +1,54 @@
+/*Estilização do arquivo index.html*/
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    background-image: url('img/tumba.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+h1 {
+    color: #FFFFFF;
+    font-family: 'Cormorant Garamond', serif;
+    text-align: center;
+    font-size: 55px;
+}
+p {
+    color: #FFFFFF;
+    text-align: center;
+    text-shadow: 3px 3px 4px black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 19px;
+    line-height: 1.5;
+}
+hr {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#footer {
+    color: #FFFFFF;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+#container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+#player {
+    display: flex;
+    justify-content: center; 
+    margin-bottom: 20px;
+}
+#topo {
+    display: flex;
+    justify-content: right;
+    color: #FFFFFF;
+}
+
